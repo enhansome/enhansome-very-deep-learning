@@ -46,7 +46,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-23T17:40:43Z",
-                "open_issues": 254,
+                "open_issues": 256,
                 "owner": "HIPS",
                 "repo": "autograd",
                 "stars": 7558,
@@ -98,7 +98,7 @@
                 "open_issues": 30,
                 "owner": "liuzhuang13",
                 "repo": "DenseNet",
-                "stars": 4873,
+                "stars": 4874,
                 "topics": [
                   "deep-learning"
                 ]
@@ -151,7 +151,7 @@
                 "open_issues": 37,
                 "owner": "Lasagne",
                 "repo": "Recipes",
-                "stars": 937,
+                "stars": 936,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:42:14.544Z"
@@ -405,7 +405,7 @@
                 "open_issues": 16,
                 "owner": "hujie-frank",
                 "repo": "SENet",
-                "stars": 3655,
+                "stars": 3656,
                 "topics": [
                   "caffe",
                   "gpu",
@@ -472,7 +472,7 @@
                 "open_issues": 1,
                 "owner": "yueatsprograms",
                 "repo": "Stochastic_Depth",
-                "stars": 482,
+                "stars": 481,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:42:14.544Z"
@@ -517,11 +517,11 @@
                 "id": 45717250,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T15:30:56Z",
-                "open_issues": 3399,
+                "last_commit": "2026-11-27T15:22:46Z",
+                "open_issues": 3391,
                 "owner": "tensorflow",
                 "repo": "tensorflow",
-                "stars": 201857,
+                "stars": 201884,
                 "topics": [
                   "deep-learning",
                   "deep-neural-networks",
@@ -551,7 +551,7 @@
                 "open_issues": 579,
                 "owner": "tflearn",
                 "repo": "tflearn",
-                "stars": 9558,
+                "stars": 9557,
                 "topics": [
                   "data-science",
                   "deep-learning",
@@ -629,7 +629,7 @@
                 "open_issues": 38,
                 "owner": "ry",
                 "repo": "tensorflow-resnet",
-                "stars": 1663,
+                "stars": 1662,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:42:14.544Z"
@@ -650,7 +650,7 @@
                 "open_issues": 37,
                 "owner": "Lasagne",
                 "repo": "Recipes",
-                "stars": 937,
+                "stars": 936,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:42:14.544Z"
@@ -1063,7 +1063,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-26T15:45:48.023Z",
+    "last_updated": "2026-11-27T15:34:33.113Z",
     "original_repository_info": {
       "archived": false,
       "description": "♾A curated list of papers and code about very deep neural networks",
