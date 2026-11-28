@@ -40,13 +40,13 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "Efficiently computes derivatives of NumPy code.",
+                "description": "Efficiently computes derivatives of Python and NumPy code.",
                 "homepage": null,
                 "id": 27082457,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-23T17:40:43Z",
-                "open_issues": 256,
+                "last_commit": "2026-11-28T08:58:39Z",
+                "open_issues": 253,
                 "owner": "HIPS",
                 "repo": "autograd",
                 "stars": 7558,
@@ -430,7 +430,7 @@
                 "open_issues": 24,
                 "owner": "szagoruyko",
                 "repo": "wide-residual-networks",
-                "stars": 1312,
+                "stars": 1311,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:42:14.544Z"
@@ -517,11 +517,11 @@
                 "id": 45717250,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T15:22:46Z",
-                "open_issues": 3391,
+                "last_commit": "2026-11-28T13:28:50Z",
+                "open_issues": 3405,
                 "owner": "tensorflow",
                 "repo": "tensorflow",
-                "stars": 201884,
+                "stars": 201725,
                 "topics": [
                   "deep-learning",
                   "deep-neural-networks",
@@ -551,7 +551,7 @@
                 "open_issues": 579,
                 "owner": "tflearn",
                 "repo": "tflearn",
-                "stars": 9557,
+                "stars": 9556,
                 "topics": [
                   "data-science",
                   "deep-learning",
@@ -1063,7 +1063,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T15:34:33.113Z",
+    "last_updated": "2026-11-28T14:30:20.438Z",
     "original_repository_info": {
       "archived": false,
       "description": "♾A curated list of papers and code about very deep neural networks",
